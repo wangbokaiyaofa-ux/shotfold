@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1200" width="1200" height="1200">
+<defs>
+ <pattern id="weave" width="13" height="13" patternUnits="userSpaceOnUse">
+ <rect x="1" y="1" width="11" height="11" rx="2" fill="#862a0c" opacity=".33"/>
+ <path d="M1 12V1H12" stroke="#ffb06d" fill="none" stroke-width="2" opacity=".55"/>
+ </pattern>
+ <pattern id="linen" width="4" height="6" patternUnits="userSpaceOnUse"><path d="M0 6V0H4" fill="none" stroke="#986028" opacity=".18"/></pattern>
+ <linearGradient id="wall" x2="1" y2=".6"><stop stop-color="#dbbc91"/><stop offset="1" stop-color="#f9e6bf"/></linearGradient>
+ <linearGradient id="roll" x2="0" y2="1"><stop stop-color="#d84b1d"/><stop offset=".29" stop-color="#ff803f"/><stop offset=".66" stop-color="#e85019"/><stop offset="1" stop-color="#96250d"/></linearGradient>
+ <linearGradient id="drape"><stop stop-color="#fa702a"/><stop offset=".23" stop-color="#ff8638"/><stop offset=".34" stop-color="#bc3410"/><stop offset=".51" stop-color="#f75e16"/><stop offset=".62" stop-color="#8e250c"/><stop offset=".86" stop-color="#fe6d1c"/><stop offset="1" stop-color="#c2390d"/></linearGradient>
+ <filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".52" numOctaves="3" stitchTiles="stitch"/></filter>
+ <path id="leaf" d="M0 0 Q-37 -28 -8 -101 Q22 -61 0 0" fill="#535a2a"/>
+ <g id="branch"><path d="M-12 0Q115 45 179 232" stroke="#654223" fill="none" stroke-width="4"/><use href="#leaf" transform="translate(59 47) rotate(106)"/><use href="#leaf" transform="translate(95 85) rotate(-33)"/><use href="#leaf" transform="translate(122 120) rotate(114)"/><use href="#leaf" transform="translate(148 166) rotate(-49)"/><use href="#leaf" transform="translate(161 190) rotate(145)"/><use href="#leaf" transform="translate(176 223) rotate(183)"/></g>
+ <path id="bag" d="M100 138H498L514 584H84Z"/>
+ <path id="cylinder" d="M111 200H493Q565 210 565 300T493 400H111Z"/>
+ <path id="hang" d="M287 113Q299 97 312 113L423 404 354 429 362 466 304 501 250 457 242 435 160 403Z"/>
+ <clipPath id="sq"><path d="M0 0H600V600H0Z"/></clipPath>
+</defs>
+<g clip-path="url(#sq)">
+<rect width="600" height="600" fill="url(#wall)"/>
+<path d="M0 0H420L0 302ZM0 445 600 92V167L0 522Z" fill="#71502e" opacity=".15"/>
+<g transform="rotate(19 300 300) translate(0 8)">
+<path d="M154 195C154 -59 427 -44 427 194" fill="none" stroke="#c29e75" stroke-width="41"/>
+<path d="M146 190C146 -64 419 -49 419 184" fill="none" stroke="#fff0d0" stroke-width="34"/>
+<use href="#bag" x="14" y="14" fill="#b69467"/>
+<use href="#bag" fill="#f9e5bf"/><use href="#bag" fill="url(#linen)"/>
+<path d="M100 170H499M100 147H498M98 177H500" stroke="#c5a271" stroke-width="2" stroke-dasharray="6 3"/>
+<path d="M155 139V202H191V139M395 139V202H431V139" fill="#e8cda4" stroke="#b59168" stroke-dasharray="4 3"/>
+</g>
+<g transform="rotate(-45 300 300) translate(-7 -7)">
+<use href="#cylinder" x="-12" y="33" fill="#63300f" opacity=".35"/>
+<ellipse cx="99" cy="333" rx="64" ry="100" fill="#8d5027" opacity=".33"/>
+<path d="M482 283Q627 246 607 305Q596 344 485 319" stroke="#b79468" stroke-width="24" fill="none"/>
+<path d="M482 275Q627 238 607 297Q596 336 485 311" stroke="#fff2d2" stroke-width="21" fill="none"/>
+<use href="#cylinder" fill="url(#roll)"/><use href="#cylinder" fill="url(#weave)"/>
+<path d="M167 200C247 211 251 385 167 400M188 200C268 211 272 385 188 400" stroke="#ffe2ad" stroke-width="8" fill="none"/>
+<ellipse cx="111" cy="300" rx="64" ry="100" fill="#9f2a10" stroke="#fd6b27" stroke-width="7"/>
+<path d="M120 298C120 250 79 296 106 327C143 367 167 250 117 242C64 233 59 368 113 369C175 370 186 211 105 212C43 211 27 394 112 395H342" stroke="#ed5017" stroke-width="12" fill="none"/>
+</g>
+<use href="#branch" transform="translate(495 -64) rotate(-13)"/>
+</g>
+<g transform="translate(600)" clip-path="url(#sq)">
+<rect width="600" height="600" fill="url(#wall)"/>
+<path d="M0 0H474L0 335ZM600 140 0 555V600H600Z" fill="#86532e" opacity=".14"/>
+<rect y="532" width="600" height="68" fill="#be8752"/><path d="M0 532H600V561H0Z" fill="#f5cc92"/>
+<use href="#hang" x="34" y="18" fill="#946133" opacity=".31"/>
+<path d="M296 144 Q269 24 301 51 Q327 38 304 144" stroke="#fff3d2" fill="none" stroke-width="12"/>
+<circle cx="305" cy="61" r="21" fill="#80441a"/><circle cx="298" cy="54" r="21" fill="#bf7a37"/>
+<use href="#hang" fill="url(#drape)"/><use href="#hang" fill="url(#weave)"/>
+<path d="M171 369 244 396 303 459 349 430 415 372M167 385 240 412 303 475 353 446 419 388" stroke="#ffe8bd" stroke-width="7" fill="none"/>
+<path d="M298 145 244 440 266 467ZM306 148 353 433 368 422Z" fill="#791805" opacity=".35"/>
+<use href="#branch" transform="translate(-52 -22) scale(.9)"/>
+<ellipse cx="517" cy="548" rx="77" ry="7" opacity=".3" fill="#6c3920"/>
+<path d="M446 515Q457 579 565 538L572 515Z" fill="#5a592b"/><ellipse cx="509" cy="515" rx="63" ry="12" fill="#928947"/><rect x="470" y="495" width="77" height="22" rx="10" fill="#fff1cf"/>
+</g>
+<g transform="translate(0 600)" clip-path="url(#sq)"><g transform="rotate(-26 300 300)"><rect x="-200" y="-200" width="1000" height="1000" fill="url(#drape)"/>
+<path d="M-250 360Q25 252 252 362T800 360M-250 431Q25 323 252 433T800 431" fill="none" stroke="#ffebc1" stroke-width="31"/>
+<g transform="scale(3.7)"><rect x="-70" y="-70" width="340" height="340" fill="url(#weave)"/></g></g></g>
+<g transform="translate(600 600)" clip-path="url(#sq)">
+<rect width="600" height="600" fill="url(#wall)"/>
+<path d="M0 0H432L0 338Z" fill="#71502e" opacity=".15"/>
+<path d="M392 141C431 12 507 48 422 142" stroke="#fff2d2" stroke-width="20" fill="none"/>
+<rect x="128" y="124" width="380" height="420" rx="26" fill="#744622" opacity=".26"/>
+<rect x="108" y="108" width="384" height="416" rx="22" fill="#932307"/>
+<rect x="108" y="94" width="384" height="414" rx="22" fill="#ef5717"/>
+<path d="M108 450H492M108 473H492" stroke="#ffefce" stroke-width="10"/>
+<rect x="108" y="94" width="384" height="414" rx="22" fill="url(#weave)"/>
+</g>
+<rect width="1200" height="1200" filter="url(#grain)" opacity=".19" style="mix-blend-mode:multiply"/>
+</svg>
